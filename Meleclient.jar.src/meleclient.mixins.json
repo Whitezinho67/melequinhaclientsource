@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "package": "com.meleclient.mixin",
+  "refmap": "meleclient.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftMixin",
+    "BlockEspBlockUpdateMixin",
+    "MinecraftUserAccessor",
+    "ScreenWidgetInvoker",
+    "EspHealthNameTagMixin",
+    "EspHealthVisibilityMixin",
+    "ConnectionMixin",
+    "ServerboundMovePlayerPacketAccessor",
+    "PlayerGlowRenderMixin",
+    "BoatCorrectionMixin",
+    "RenderTypeInvoker",
+    "LocalPlayerSpectateMixin",
+    "FreeCamDamageMixin",
+    "FreeCamCameraMixin",
+    "FreeCamMouseMixin",
+    "FreeCamPickMixin",
+    "FreeCamVisGraphMixin",
+    "SafeWalkMixin",
+    "XrayBlockRendererMixin",
+    "XrayRenderTypeMixin",
+    "XraySodiumBlockRendererMixin",
+    "XraySodiumContextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

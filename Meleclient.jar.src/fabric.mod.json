@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "meleclient",
+  "version": "1.0.0-v142-360-bind-only-test",
+  "name": "Meleclient",
+  "description": "Client do Melequinha: menu no Delete com funções extras.",
+  "authors": [
+    "Melequinha"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.meleclient.GiroDeCabecaClient",
+      "com.meleclient.MeleclientClient"
+    ]
+  },
+  "mixins": [
+    "meleclient.mixins.json",
+    "meleclient-visual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

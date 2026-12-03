@@ -1,0 +1,23 @@
+{
+  "key.category.meleclient.main": "Meleclient",
+  "key.meleclient.open_menu": "Abrir menu",
+  "key.meleclient.toggle_mlg": "Ligar/desligar MLG Água",
+  "key.meleclient.toggle_boat": "Ligar/desligar MLG Barco",
+  "key.meleclient.toggle_mlg_slime": "Ligar/desligar MLG Slime",
+  "key.meleclient.toggle_mlg_cobweb": "Ligar/desligar MLG Teia",
+  "key.meleclient.toggle_mlg_wind_charge": "Ligar/desligar MLG Bolinha de Vento",
+  "key.meleclient.toggle_boat_flight": "Ligar/desligar Voo de Barco",
+  "key.meleclient.boat_flight_descend": "Voo de Barco: descer",
+  "key.meleclient.toggle_click_tp": "Ligar/desligar Click TP",
+  "key.meleclient.toggle_no_fall": "Ligar/desligar No Fall",
+  "key.meleclient.toggle_djump": "Ligar/desligar Double Jump",
+  "key.meleclient.toggle_fly": "Ligar/desligar Fly",
+  "key.meleclient.toggle_safe_walk": "Ligar/desligar Safe Walk",
+  "key.meleclient.toggle_player_glow": "Ligar/desligar Glow de jogadores",
+  "key.meleclient.toggle_spectate": "Abrir/encerrar Spectate",
+  "key.meleclient.toggle_xray": "Ligar/desligar Xray",
+  "key.meleclient.toggle_esp": "Ligar/desligar ESP",
+  "key.meleclient.toggle_giro": "Ligar/desligar Giro",
+  "key.meleclient.menu_open": "Abrir menu do Meleclient",
+  "key.meleclient.toggle_spin_360": "Ligar/desligar 360*"
+}
